@@ -44,7 +44,7 @@ input {
 .postcard-footer {
 	text-align: center;
 }
-button {
+.button {
 	background-color: aqua;
 	padding: 10px;
 	height: 50px;
@@ -52,4 +52,13 @@ button {
 	font-family: Verdana;
 	font-size: 20px;
 	border-radius: 50px;
+	cursor: default;
+	text-decoration: none;
+
 }
+.button:hover {
+	background-color: aquamarine;
+	color: aliceblue;
+	cursor: pointer;
+
+ }
